@@ -11,6 +11,8 @@ Questo repository contiene gli agenti che producono i video social dell'account 
 | `copywriter` | Didascalie, titoli, inviti all'azione, testi inserzioni |
 | `produttore-video` | Video finito con HeyGen, ElevenLabs, Higgsfield |
 | `media-buyer` | Campagne a pagamento, budget, test, lettura risultati |
+| `email-marketing` | Newsletter e sequenze in ActiveCampaign, un argomento per mail |
+| `esperto-software` | Strumenti, integrazioni, tracciamento, automazioni, guasti |
 
 ## Flusso di lavoro
 
@@ -19,6 +21,8 @@ Questo repository contiene gli agenti che producono i video social dell'account 
 3. `copywriter` e `produttore-video` → testi e video (possono lavorare in parallelo).
 4. L'utente approva il video. Solo dopo si pubblica.
 5. `media-buyer` → piano di sponsorizzazione, poi resoconto dei risultati che torna al punto 1.
+
+`email-marketing` lavora in parallelo sulla newsletter, partendo dallo stesso brief del `ricercatore`. `esperto-software` interviene quando serve collegare, tracciare o automatizzare.
 
 ## Regole comuni
 
